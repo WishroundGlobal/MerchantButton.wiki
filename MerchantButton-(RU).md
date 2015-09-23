@@ -1,4 +1,4 @@
-## Код кнопки
+# Код кнопки
 
 ***
 1. В `<head>` страницы товара добавить
@@ -8,7 +8,7 @@
 `<a href="#" onclick="wishroundCreateWishitIframe({mid: 'merchant_id', lang: 'ru'}); return false;">Хочу в подарок</a>`
 
 Параметры `source_site` и `merchant_id` предоставляются индивидуально.
-
+***
 
 Техническая поддержка
 support [@] wishround.com
